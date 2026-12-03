@@ -1,207 +1,177 @@
 {
   "meta": {
-    "title": "Fiz Rey Armesto - Enxeñeiro Informático e Desenvolvedor VR/AR",
-    "description": "Fiz Rey Armesto - Enxeñeiro Informático e Desenvolvedor VR/AR. Especializado en Unity, Unreal Engine e experiencias inmersivas."
+    "title": "Fiz Rey Armesto — Railway Simulation Software Engineer",
+    "description": "Fiz Rey Armesto — Enxeñeiro de Software de Simulación Ferroviaria especializado en ERTMS/ETCS, sinalización ASFA, simuladores en Unity/C# e integración nativa en C++."
   },
   "nav": {
-    "about": "Acerca de",
-    "experience": "Experiencia",
+    "skip": "Saltar ao contido principal",
     "projects": "Proxectos",
+    "experience": "Experiencia",
     "skills": "Habilidades",
+    "education": "Educación",
     "contact": "Contacto",
     "darkMode": "Escuro",
     "lightMode": "Claro"
   },
   "hero": {
-    "greeting": "Ola, son",
-    "name": "Fiz Rey Armesto",
-    "title": "Enxeñeiro Informático e Desenvolvedor VR/AR",
-    "description": "Creo experiencias inmersivas usando Unity e Unreal Engine, especializándome en desenvolvemento VR e solucións interactivas innovadoras.",
-    "viewWork": "Ver o Meu Traballo",
-    "downloadResume": "Descargar CV"
-  },
-  "about": {
-    "title": "Sobre Min",
-    "description": "Son Enxeñeiro Informático con paixón por crear experiencias dixitais inmersivas. A miña experiencia céntrase no desenvolvemento VR/AR, programación de xogos e tecnoloxías interactivas de vangarda.",
-    "development": {
-      "title": "Desenvolvemento",
-      "description": "Unity, Unreal Engine, C#, C++, JavaScript"
-    },
-    "vrar": {
-      "title": "VR/AR",
-      "description": "Experiencias inmersivas, videoxogos VR, aplicacións AR"
-    },
-    "engineering": {
-      "title": "Enxeñería",
-      "description": "Arquitectura de software, deseño de sistemas, optimización"
-    }
-  },
-  "experience": {
-    "title": "Experiencia Profesional",
-    "downloadResume": "Descargar CV",
-    "current": "Posición Actual",
-    "present": "Presente",
-    "arsoft": {
-      "position": "Programador Junior",
-      "company": "ARSOFT",
-      "location": "Salamanca, España",
-      "description": "Desenvolvedor Líder de experiencias VR/AR incluíndo showcases inmersivos de apicultura con integración de vídeo 360°. Creación de simuladores de condución ferroviaria e contido educativo interactivo en Unity.",
-      "internship": {
-        "position": "Desenvolvedor Unity (Prácticas)",
-        "description": "Construín simulacións cirúrxicas nativas para Meta Quest 2 desde cero co framework UltimateXR para Unity."
-      }
-    },
-    "freelance": {
-      "position": "Desenvolvedor de Videoxogos",
-      "company": "Desenvolvedor Freelance",
-      "description": "Creando videoxogos independentes e experiencias VR, participando en game jams e desenvolvendo solucións personalizadas para clientes."
-    }
-  },
-  "education": {
-    "title": "Educación",
-    "degree": "Enxeñería Informática",
-    "university": "Universidad de Salamanca",
-    "thesis": "Tese: Desenvolvemento dun videoxogo VR multixogador usando Unreal Engine 5."
-  },
-  "certificates": {
-    "title": "Certificados",
-    "c1Advanced": {
-      "title": "C1 Advanced",
-      "score": "Puntuación 187",
-      "description": "Certificado de Inglés Avanzado (CAE) emitido por Cambridge English Language Assessment, parte da Universidade de Cambridge."
-    },
-    "cProgramming": {
-      "title": "Programación C",
-      "level": "Nivel básico",
-      "description": "Certificado pola finalización do curso de programación C (Nivel Básico) (6ª Edición) emitido pola Universidad de Salamanca."
+    "eyebrow": "Salamanca, España · Simulación Ferroviaria e Tempo Real",
+    "title": "Railway Simulation Software Engineer",
+    "subtitle": "Sinalización ERTMS / ETCS e ASFA · Unity/C# · Integración C++ Nativa",
+    "description": "Especializado en simuladores de condución ferroviaria en tempo real para contornas de produción (Renfe), modelado de sistemas de seguridade (ETCS Baselines 2.3.0d e 3.6.0 — SUBSET-026, SUBSET-040 —, ASFA V3/V4 e NAS 840 de ADIF), xeración de datos de balizas e RBC a partir de enclavamentos, ferramentas data-driven e integración con DLLs nativas en C++.",
+    "downloadResume": "Descargar CV (PDF)",
+    "viewWork": "Ver Proxectos",
+    "cardRole": "Núcleo de Simulación en Produción · ARSOFT",
+    "specs": {
+      "signallingLabel": "Sinalización",
+      "standardsLabel": "Normativa",
+      "pipelineLabel": "Pipeline",
+      "runtimeLabel": "Runtime"
     }
   },
   "projects": {
-    "title": "Proxectos Destacados",
+    "blockA": {
+      "kicker": "01 / FOCO PRINCIPAL",
+      "title": "Simulación Ferroviaria e Enxeñaría Core",
+      "subtitle": "Simulación de sistemas de protección ferroviaria en produción, arquitectura XR multiplataforma e enxeñaría en tempo real."
+    },
+    "blockB": {
+      "kicker": "02 / XR SECUNDARIO E GAME JAMS",
+      "title": "Experiencias Inmersivas, Game Jams e Ferramentas",
+      "subtitle": "Experiencias XR previas, prototipos xogables en WebGL de Ludum Dare (48–72h) e ferramentas de editor para Unreal Engine."
+    },
     "categories": {
       "professional": "Profesional",
-      "personal": "Persoal",
       "gameJam": "Game Jam",
-      "learning": "Aprendizaxe",
-      "interview": "Entrevista"
+      "learning": "Ferramentas"
     },
-    "beeShowcase": {
-      "title": "Experiencia VR/AR Apicultura Miel 79",
-      "description": "Experiencia VR inmersiva con vídeos 360° que mostra a conservación de abellas, exploración de colmeas e procesos de produción de mel. Inclúe visitas virtuais interactivas a colmeas reais."
+    "actions": {
+      "watchDemo": "Ver Demo",
+      "watchVideo": "Ver Vídeo"
+    },
+    "renfeSimulator": {
+      "badge": "Caso de Estudo en Produción · Renfe / ARSOFT",
+      "title": "Simulador de Condución Ferroviaria (ERTMS/ETCS e ASFA)",
+      "description": "Simulador de condución ferroviaria en tempo real despregado para Renfe, modelando sistemas de seguridade europeos e españois, datos reais de enclavamentos e integración de lóxica ETCS en C++ nativo.",
+      "bullets": {
+        "b1": "Simulación de ASFA V3/V4 e ERTMS/ETCS Baselines 2.3.0d e 3.6.0 aliñada con ETCS SUBSET-026, SUBSET-040 e NAS 840 (ADIF) (EVC, RBC, sinalización en vía e balizas).",
+        "b2": "Traballo con lóxica de enclavamentos para xerar datos precisos e conformes a norma de balizas e RBC aliñados coa infraestrutura real.",
+        "b3": "Ferramentas data-driven en C# para xerar vías, sinais e infraestrutura ferroviaria a partir de conxuntos de datos reais.",
+        "b4": "Integración e adaptación de DLLs nativas en C++ coa lóxica de ETCS xunto ao núcleo de simulación Unity/C#, ademais de soporte de integración con mandos de cabina e sistemas hápticos.",
+        "b5": "Enxeñeiro principal nun equipo rotativo de 7–10 enxeñeiros e interlocución técnica directa con Renfe."
+      }
     },
     "eyeflow": {
       "title": "Eyeflow",
-      "description": "Empaquetamento, refactorización e optimización de \"legacy code\" para apoiar o desenvolvemento multiplataforma en Unity XR. Implementación de novas interfaces e interaccións para PC e VR."
-    },
-    "renfeSimulator": {
-      "title": "Simulador de Realidade Virtual para formación de maquinistas",
-      "description": "Creación dun simulador VR de condución ferroviaria, involucrando ferramentas para a xeración de vías de tren e sinais baseados en datos reais e o sistema de seguridade do tren (ASFA e ERTMS)."
+      "description": "Refactorización, empaquetado e optimización de código legado para soportar desenvolvemento multiplataforma en Unity XR (Android standalone, PC e PCVR), implementando novas interfaces e interaccións."
     },
     "vrsurvival": {
+      "badge": "TFG · Matrícula de Honra",
       "title": "VRSurvival",
-      "description": "Xogo VR multixogador de supervivencia desenvolvido con Unreal Engine 5 e VRExpansionPlugin.",
+      "description": "Videoxogo de supervivencia VR multixogador desenvolvido con Unreal Engine 5 e VRExpansionPlugin. Traballo de Fin de Grao na USAL distinguido con Matrícula de Honra.",
       "viewProject": "Ver Proxecto"
     },
+    "beeShowcase": {
+      "roleBadge": "Lead Developer",
+      "title": "Miel 79 — Experiencia VR/AR de Apicultura",
+      "description": "Experiencia inmersiva en VR con integración de vídeo 360° para exploración de colmeas e procesos de produción apícola."
+    },
+    "static": {
+      "title": "STATIC — Ludum Dare 59",
+      "description": "Crebacabezas de comunicación ambientado nos anos 70: escanea frecuencias, decodifica Morse e responde chamadas contrarreloxo. Creado en 72h con Unity.",
+      "playGame": "Xogar"
+    },
+    "shinjukuEki": {
+      "title": "Shinjuku-eki — Ludum Dare 57",
+      "description": "Aventura atmosférica de crebacabezas nunha estación creada en Unity WebGL para a Ludum Dare 57.",
+      "playGame": "Xogar"
+    },
     "yabs": {
-      "title": "YABS - Ludum Dare 55",
-      "description": "Xogo creado en 48 horas para a game jam Ludum Dare, mostrando habilidades de prototipado rápido.",
+      "title": "YABS — Ludum Dare 55",
+      "description": "Xogo desenvolvido en 48 horas para Ludum Dare 55, demostrando prototipado rápido en Unity/C#.",
       "playGame": "Xogar",
       "ludumDare": "Ludum Dare"
     },
-    "shinjukuEki": {
-      "title": "Shinjuku-eki - Ludum Dare 57",
-      "description": "Xogo creado para Ludum Dare 57, con gameplay atmosférico e mecánicas innovadoras.",
-      "playGame": "Xogar"
-    },
-    "static": {
-      "title": "STATIC - Ludum Dare 59",
-      "description": "Crebacabezas de comunicación ambientado nos 70: escanea frecuencias de radio, decodifica Morse e responde chamadas contrarreloxo. Creado en 72 horas con Unity para Ludum Dare 59.",
-      "playGame": "Xogar"
-    },
     "noche": {
-      "title": "Noche - Indie Spain Jam 2023",
-      "description": "Rol de Programador Principal na game jam española indie, creando experiencia de terror atmosférica."
+      "title": "Noche — Indie Spain Jam 2023",
+      "description": "Programador principal na Indie Spain Jam 2023, creando unha experiencia atmosférica de terror en Unreal Engine 5."
     },
     "customEditor": {
-      "title": "Curso de Ferramentas de Editor UE5",
-      "description": "Código fonte para ferramentas avanzadas do editor de Unreal Engine 5 e fluxos de desenvolvemento personalizados.",
+      "title": "UE5 Custom Editor Tools",
+      "description": "Código fonte en C++ e fluxos de traballo para ferramentas personalizadas do editor de Unreal Engine 5.",
       "viewOnGithub": "Ver en GitHub"
-    },
-    "endlessRunner": {
-      "title": "Endless Runner",
-      "description": "Xogo feito con Unity como tarefa para unha entrevista, demostrando habilidades básicas de desenvolvemento de xogos."
+    }
+  },
+  "experience": {
+    "kicker": "03 / EXPERIENCIA",
+    "title": "Experiencia Profesional",
+    "downloadResume": "Descargar CV (PDF)",
+    "present": "Presente",
+    "arsoft": {
+      "location": "Salamanca, España",
+      "position": "Railway Simulation Software Engineer",
+      "bullets": {
+        "b1": "Enxeñeiro principal nun equipo rotativo de 7–10 enxeñeiros desenvolvendo e mantendo simuladores de condución ferroviaria en produción (Unity/C#) despregados para Renfe.",
+        "b2": "Implementación e simulación de ASFA V3/V4 e ERTMS/ETCS Baselines 2.3.0d e 3.6.0 (aliñados con SUBSET-026, SUBSET-040 e ADIF NAS 840), cubrindo sinalización en vía, disposición de balizas, EVC e comportamento de RBC.",
+        "b3": "Traballo con lóxica de enclavamentos para xerar datos de balizas e conxuntos RBC precisos e conformes a norma.",
+        "b4": "Desenvolvemento de ferramentas data-driven en C# para xerar vías, sinais e infraestrutura ferroviaria a partir de datos reais.",
+        "b5": "Integración e adaptación de DLLs nativas en C++ (lóxica ETCS) con Unity/C#, resolución de incidencias entre capas e soporte de integración software con mandos de cabina e sistemas hápticos.",
+        "b6": "Interlocución técnica con Renfe para aclarar regras de operación, casos límite de sinalización e comportamento de protección do tren, traducíndoos en requisitos do simulador."
+      },
+      "internship": {
+        "position": "Unity Developer Intern",
+        "description": "Desenvolvemento desde cero dunha simulación cirúrxica VR standalone con Unity e UltimateXR; incorporación posterior a tempo completo como enxeñeiro de simulación."
+      }
     }
   },
   "skills": {
+    "kicker": "04 / STACK TÉCNICO",
     "title": "Habilidades Técnicas",
-    "professionalSkills": "Habilidades Profesionais",
-    "programmingLanguages": "Linguaxes de Programación",
-    "gameEngines": "Motores de Xogo",
-    "programming": "Programación",
-    "vrar": "VR/AR",
-    "toolsTech": "Ferramentas e Tecnoloxía",
-    "items": {
-      "unrealEngine": "Unreal Engine",
-      "unity": "Unity",
-      "git": "Git",
-      "sqlNosql": "SQL / NoSQL",
-      "linux": "Linux (deb)",
-      "visualStudio": "Visual Studio",
-      "scrum": "Scrum / Jira",
-      "photoshop": "Photoshop / Lightroom",
-      "realityCapture": "RealityCapture",
-      "firebase": "Firebase",
-      "ueBlueprints": "UE Blueprints",
-      "vr": "XR",
-      "csharp": "C#",
-      "c": "C",
-      "cpp": "C++",
-      "python": "Python",
-      "java": "Java",
-      "javascript": "JavaScript",
-      "unrealEngine45": "Unreal Engine 4/5",
-      "vrExpansion": "VRExpansionPlugin",
-      "csharpNet": "C# .NET",
-      "oculusSDK": "Oculus SDK",
-      "openXR": "OpenXR",
-      "steamVR": "SteamVR",
-      "handTracking": "Seguimento de Mans",
-      "gitVersionControl": "Git / Control de Versións",
-      "blender": "Blender",
-      "agileDevelopment": "Desenvolvemento Áxil"
+    "categories": {
+      "railway": "Ferrocarril e Sinalización",
+      "software": "Software e Motores",
+      "native": "Nativo e Integración",
+      "tools": "Ferramentas e Linguaxes"
+    },
+    "lists": {
+      "railway": "ERTMS/ETCS (Baselines 2.3.0d, 3.6.0; SUBSET-026, SUBSET-040) · ASFA V3/V4 · ADIF NAS 840 · Enclavamentos · Simulación EVC e RBC · Datos de balizas e vía · Sistemas de sinalización e protección",
+      "software": "C# · Unity · Unreal Engine 5 · Deseño Orientado a Obxectos · Refactorización · Depuración · Probas de Integración · Ferramentas Data-Driven",
+      "native": "Integración e adaptación de DLLs nativas C++ (lóxica ETCS) · Interoperabilidade Unity/C#–C++ · Integración software–hardware (mandos de cabina e háptica)",
+      "tools": "Git · Jira · Visual Studio · Linux · C · C++ · Python · Java"
+    }
+  },
+  "education": {
+    "kicker": "05 / FORMACIÓN E IDIOMAS",
+    "title": "Educación e Idiomas",
+    "degree": "Grao en Enxeñaría Informática",
+    "university": "Universidade de Salamanca (USAL)",
+    "thesis": "Traballo de Fin de Grao: VRSurvival, videoxogo multixogador en realidade virtual desenvolvido con Unreal Engine 5. Cualificado con Matrícula de Honra.",
+    "languages": "Idiomas: Castelán (Nativo) · Galego (Nativo) · Inglés (C1 — Cambridge C1 Advanced)"
+  },
+  "certificates": {
+    "c1Advanced": {
+      "title": "Cambridge C1 Advanced (CAE)",
+      "score": "Puntuación 187 · Cambridge English Language Assessment"
     }
   },
   "contact": {
-    "title": "Traballemos Xuntos",
-    "description": "Sempre estou interesado en novas oportunidades e proxectos emocionantes. Xa sexa que necesites desenvolvemento VR, programación de xogos ou consultoría técnica, ¡conectemos!",
-    "email": "Email",
-    "linkedin": "LinkedIn",
-    "github": "GitHub"
+    "kicker": "06 / CONTACTO",
+    "title": "Falemos",
+    "description": "Aberto a oportunidades en simulación ferroviaria, enxeñaría de software de sinalización e sistemas en tempo real con C# / C++. Escríbeme por correo ou descarga o meu CV."
+  },
+  "footer": {
+    "role": "Railway Simulation Software Engineer",
+    "playPong": "Xogar ao Pong"
   },
   "modal": {
+    "fullscreen": "Pantalla completa",
     "close": "Pechar"
   },
   "game": {
     "pong": {
-      "clickToStart": "Fai clic no canvas para comezar",
-      "moveKeys": "W/S ou ↑/↓ para mover",
-      "escToExit": "ESC para saír",
-      "scrollToExplore": "Desprázate para explorar o portafolio",
-      "firstToWin": "¡O primeiro en chegar a 5 puntos gaña!",
-      "gameStarted": "¡Xogo Iniciado!",
-      "youScore": "¡Ti Puntuaches!",
-      "fizScores": "¡FIZ Puntúa!",
-      "youWin": "¡Gañaches! 🎉 Fai clic para xogar de novo ou desprázate para explorar",
-      "fizWins": "¡FIZ Gaña! 😢 Fai clic para xogar de novo ou desprázate para explorar",
-      "youWon": "¡Gañaches! Fai clic para xogar de novo",
-      "fizWon": "¡FIZ Ganou! Fai clic para xogar de novo",
-      "playerLabel": "TI",
-      "fizLabel": "FIZ",
-      "vs": "VS",
-      "exitGame": "Saír do Xogo"
+      "moveKeys": "Móvete con W/S, ↑/↓ ou arrastrando. Gaña quen chegue a 5.",
+      "start": "Comezar / Reiniciar",
+      "youWon": "Gañaches!",
+      "fizWon": "Fiz gaña!"
     }
-  },
-  "footer": {
-    "copyright": "Copyright © Fiz Rey Armesto 2025"
   }
 }

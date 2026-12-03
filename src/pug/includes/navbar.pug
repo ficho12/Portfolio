@@ -1,38 +1,24 @@
-nav.navbar.navbar-expand-lg.navbar-light.py-3.border-bottom
-    .container.px-5
-        a.navbar-brand(href='#')
-            span.fw-bold Fiz Rey Armesto
-        button.navbar-toggler.border-0(type='button', data-bs-toggle='collapse', data-bs-target='#navbarSupportedContent', aria-controls='navbarSupportedContent', aria-expanded='false', aria-label='Toggle navigation')
-            span.navbar-toggler-icon
-        #navbarSupportedContent.collapse.navbar-collapse
-            ul.navbar-nav.ms-auto.mb-2.mb-lg-0.fw-semibold
-                li.nav-item
-                    a.nav-link.px-3(href='#about', data-i18n='nav.about') About
-                li.nav-item
-                    a.nav-link.px-3(href='#experience', data-i18n='nav.experience') Experience
-                li.nav-item
-                    a.nav-link.px-3(href='#projects', data-i18n='nav.projects') Projects
-                li.nav-item
-                    a.nav-link.px-3(href='#skills', data-i18n='nav.skills') Skills
-                li.nav-item
-                    a.nav-link.px-3(href='#contact', data-i18n='nav.contact') Contact
-                li.nav-item.dropdown
-                    a.nav-link.dropdown-toggle.px-3(href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false')
-                        i.bi.bi-globe
-                    ul.dropdown-menu.border-0.shadow
-                        li
-                            a.dropdown-item(href='#', data-lang='en') 
-                                img.me-2(src='assets/UK-flag.png', alt='English', width='16', height='16')
-                                | English
-                        li
-                            a.dropdown-item(href='#', data-lang='es')
-                                img.me-2(src='assets/Spanish-flag.png', alt='Spanish', width='16', height='16')
-                                | Español
-                        li
-                            a.dropdown-item(href='#', data-lang='gl')
-                                img.me-2(src='assets/GL-flag.png', alt='Galician', width='16', height='16')
-                                | Galego
-                li.nav-item.ms-2
-                    button.theme-toggle(type='button', aria-label='Toggle dark mode')
-                        i.theme-icon.bi.bi-moon-fill
-                        span.theme-text(data-i18n='nav.darkMode') Dark
+header.site-header#top
+  .container.header-inner
+    a.brand(href='#top', aria-label='Fiz Rey Armesto home')
+      span.brand-mark(aria-hidden='true') FR
+      span.brand-name Fiz Rey Armesto
+
+    button.nav-toggle#navToggle(type='button', aria-expanded='false', aria-controls='primaryNav', aria-label='Toggle navigation')
+      i.bi.bi-list(aria-hidden='true')
+
+    nav.site-nav#primaryNav(aria-label='Primary navigation')
+      a.nav-link(href='#projects', data-i18n='nav.projects') Projects
+      a.nav-link(href='#experience', data-i18n='nav.experience') Experience
+      a.nav-link(href='#skills', data-i18n='nav.skills') Skills
+      a.nav-link(href='#education', data-i18n='nav.education') Education
+      a.nav-link(href='#contact', data-i18n='nav.contact') Contact
+
+    .header-actions
+      .lang-switcher(role='group', aria-label='Language selector')
+        button.lang-btn(type='button', data-lang='en', aria-pressed='true') EN
+        button.lang-btn(type='button', data-lang='es', aria-pressed='false') ES
+        button.lang-btn(type='button', data-lang='gl', aria-pressed='false') GL
+      button.theme-toggle#themeToggle(type='button', aria-label='Toggle color theme')
+        i.theme-icon.bi.bi-sun-fill(aria-hidden='true')
+        span.theme-text(data-i18n='nav.lightMode') Light

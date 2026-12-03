@@ -1,7 +1,12 @@
-footer.bg-white.py-4.mt-auto
-    .container.px-5
-        .row.align-items-center.justify-content-between.flex-column.flex-sm-row
-            .col-auto
-                .small.m-0(data-i18n='footer.copyright') Copyright &copy; Fiz Rey Armesto 2025
-            .col-auto
-                a.small(href="mailto:work@fizreyarmesto.com", style='text-decoration: none;', data-i18n='nav.contact') Contact
+footer.site-footer
+  .container.footer-inner
+    p.footer-copy
+      | &copy; 
+      span#currentYear 2026
+      |  Fiz Rey Armesto · 
+      span(data-i18n='footer.role') Railway Simulation Software Engineer
+    .footer-links
+      button.footer-action#openPongBtn(type='button', data-i18n='footer.playPong') Play Pong
+      a(href='https://github.com/ficho12', target='_blank', rel='noopener noreferrer') GitHub
+      a(href='https://www.linkedin.com/in/fizrey/', target='_blank', rel='noopener noreferrer') LinkedIn
+      a(href='mailto:work@fizreyarmesto.com') work@fizreyarmesto.com
